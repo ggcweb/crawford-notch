@@ -1,0 +1,13 @@
+# Served by SiteGround (Apache behind nginx). Static Next.js export.
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# One canonical origin: https://crawfordnotchcamping.com (no www, no plain http).
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://crawfordnotchcamping.com/$1 [R=301,L]
+
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://crawfordnotchcamping.com/$1 [R=301,L]
+</IfModule>

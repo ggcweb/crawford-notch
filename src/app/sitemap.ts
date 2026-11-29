@@ -1,70 +1,28 @@
 import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://crawfordnotchcamping.com';
+// Paths end in "/" to match `trailingSlash: true`; the slash-less form 301s on the host.
+const pages: { path: string; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency']; priority: number }[] = [
+    { path: '/', changeFrequency: 'monthly', priority: 1 },
+    { path: '/campground/', changeFrequency: 'monthly', priority: 0.9 },
+    { path: '/cabins/', changeFrequency: 'monthly', priority: 0.9 },
+    { path: '/reservations/', changeFrequency: 'monthly', priority: 0.9 },
+    { path: '/rates/', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/activities/', changeFrequency: 'monthly', priority: 0.7 },
+    { path: '/campground-map/', changeFrequency: 'yearly', priority: 0.6 },
+    { path: '/directions/', changeFrequency: 'yearly', priority: 0.6 },
+    { path: '/policies/', changeFrequency: 'yearly', priority: 0.5 },
+    { path: '/rules/', changeFrequency: 'yearly', priority: 0.5 },
+];
 
-    return [
-        {
-            url: baseUrl,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 1,
-        },
-        {
-            url: `${baseUrl}/campground`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/cabins`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/rates`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/reservations`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.9,
-        },
-        {
-            url: `${baseUrl}/activities`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.7,
-        },
-        {
-            url: `${baseUrl}/directions`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.6,
-        },
-        {
-            url: `${baseUrl}/policies`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.5,
-        },
-        {
-            url: `${baseUrl}/rules`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.5,
-        },
-        {
-            url: `${baseUrl}/campground-map`,
-            lastModified: new Date(),
-            changeFrequency: 'yearly',
-            priority: 0.6,
-        },
-    ];
+export default function sitemap(): MetadataRoute.Sitemap {
+    const lastModified = new Date();
+    return pages.map(({ path, changeFrequency, priority }) => ({
+        url: `${SITE_URL}${path}`,
+        lastModified,
+        changeFrequency,
+        priority,
+    }));
 }
