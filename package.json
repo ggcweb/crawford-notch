@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy": "npm run build && rsync -avz --delete out/ ${SG_HOST:-sg-crawford}:~/www/crawfordnotchcamping.com/public_html/",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "next": "16.1.0",
