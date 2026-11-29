@@ -24,7 +24,7 @@ const trails = [
 const attractions: { icon: IconName; title: string; desc: string }[] = [
     { icon: "train", title: "Conway Scenic Railroad", desc: "Take a scenic train ride through the mountains. Various routes available including the famous Crawford Notch route." },
     { icon: "mountain", title: "Mount Washington", desc: "Visit the highest peak in the Northeast. Drive the Auto Road or take the Cog Railway to the summit." },
-    { icon: "bag", title: "North Conway Shopping", desc: "Tax-free outlet shopping, local boutiques, and restaurants just 15 miles away." },
+    { icon: "bag", title: "North Conway Shopping", desc: "Tax-free outlet shopping, local boutiques, and restaurants about 20 miles (35 minutes) away." },
     { icon: "gondola", title: "Wildcat Mountain Gondola", desc: "Ride the gondola for spectacular views of the Presidential Range and Tuckerman Ravine." },
     { icon: "bridge", title: "Covered Bridges", desc: "Explore historic covered bridges throughout the region, perfect for photography." },
     { icon: "droplet", title: "Flume Gorge", desc: "Walk through this natural granite gorge in Franconia Notch State Park." },
@@ -32,8 +32,8 @@ const attractions: { icon: IconName; title: string; desc: string }[] = [
 
 export const metadata: Metadata = {
     alternates: { canonical: '/activities/' },
-    title: "Activities",
-    description: "Hiking, swimming in the Saco River, fishing, and family fun at Crawford Notch Campground in New Hampshire's White Mountains. Discover things to do nearby.",
+    title: "Things to Do & Hiking Near Crawford Notch, NH",
+    description: "Things to do near Crawford Notch, NH: Arethusa Falls and Mount Willard hikes, Saco River swimming and fishing, the Cog Railway, Bretton Woods, Story Land and North Conway.",
 };
 
 export default function Activities() {
@@ -43,7 +43,7 @@ export default function Activities() {
             <main className="flex-1">
                 <Section variant="brand" className="py-20 md:py-24 text-center">
                     <p className="text-ochre text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Things To Do</p>
-                    <h1 className="text-cream">Activities &amp; Attractions</h1>
+                    <h1 className="text-cream">Things to Do in Crawford Notch</h1>
                     <p className="text-cream/85 text-lg mt-3">Endless adventures in the White Mountains</p>
                 </Section>
 
