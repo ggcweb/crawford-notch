@@ -9,6 +9,7 @@ const essentials = ["Sleeping bags or bedding", "Pillows", "Towels", "Flashlight
 const recommended = ["Camp chairs", "Bug spray", "Sunscreen", "Hiking boots", "Swimwear", "Camera", "Books and games"];
 
 export const metadata: Metadata = {
+    alternates: { canonical: '/cabins/' },
     title: "Cabins & Yurts",
     description: "Cozy log cabins and yurts at Crawford Notch Campground along the Saco River in New Hampshire's White Mountains. Comfortable family lodging in the woods.",
 };

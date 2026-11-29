@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { BOOKING_URL } from '@/lib/booking';
 
 export const metadata: Metadata = {
+    alternates: { canonical: '/rates/' },
     title: "Rates & Reservations",
     description: "Reservation and payment information for Crawford Notch Campground along the Saco River in New Hampshire's White Mountains. Book online through Campspot for current rates and availability.",
 };

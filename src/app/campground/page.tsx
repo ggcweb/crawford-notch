@@ -30,6 +30,7 @@ const features: { icon: IconName; title: string; desc: string }[] = [
 ];
 
 export const metadata: Metadata = {
+    alternates: { canonical: '/campground/' },
     title: "Campground",
     description: "Secluded wooded and riverside campsites at Crawford Notch Campground in the White Mountains of New Hampshire. Tent and RV camping along the Saco River.",
 };

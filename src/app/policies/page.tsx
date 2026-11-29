@@ -6,6 +6,7 @@ import { Card } from '@/components/ui/Card';
 import { Icon } from '@/components/ui/Icon';
 
 export const metadata: Metadata = {
+    alternates: { canonical: '/policies/' },
     title: "Policies",
     description: "Reservation, payment, cancellation, and campground policies for Crawford Notch Campground in New Hampshire. Plan your White Mountains stay with confidence.",
 };

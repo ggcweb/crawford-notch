@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://crawfordnotchcamping.com',
+    url: 'https://crawfordnotchcamping.com/',
     siteName: 'Crawford Notch Campground',
     images: [
       {
@@ -56,7 +56,11 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
+  // Google Search Console ownership (URL-prefix property https://crawfordnotchcamping.com/).
+  // Removing this (or public/google9c7ec1a63c70f06d.html) un-verifies the site.
+  verification: { google: 'ZwquBIm4jnHFoXgTNMsw3nxnvUrhYhAvjJpTApvulcc' },
 };
 
 export default function RootLayout({

@@ -31,6 +31,7 @@ const attractions: { icon: IconName; title: string; desc: string }[] = [
 ];
 
 export const metadata: Metadata = {
+    alternates: { canonical: '/activities/' },
     title: "Activities",
     description: "Hiking, swimming in the Saco River, fishing, and family fun at Crawford Notch Campground in New Hampshire's White Mountains. Discover things to do nearby.",
 };

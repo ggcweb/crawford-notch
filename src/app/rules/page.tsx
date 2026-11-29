@@ -16,6 +16,7 @@ const generalRules = [
 const prohibited = ["Firearms and weapons", "Fireworks", "Loud music or generators", "Outside firewood", "Illegal substances", "Clotheslines between trees", "Cutting or damaging trees", "Glass containers at river"];
 
 export const metadata: Metadata = {
+    alternates: { canonical: '/rules/' },
     title: "Campground Rules",
     description: "Campground rules and guidelines for a safe, enjoyable stay at Crawford Notch Campground in the White Mountains of New Hampshire.",
 };
