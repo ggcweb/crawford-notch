@@ -10,8 +10,8 @@ const recommended = ["Camp chairs", "Bug spray", "Sunscreen", "Hiking boots", "S
 
 export const metadata: Metadata = {
     alternates: { canonical: '/cabins/' },
-    title: "Cabins & Yurts",
-    description: "Cozy log cabins and yurts at Crawford Notch Campground along the Saco River in New Hampshire's White Mountains. Comfortable family lodging in the woods.",
+    title: "Rustic Cabins & Yurts in the White Mountains, NH",
+    description: "Rustic log cabins and yurts for rent at Crawford Notch Campground on the Saco River in New Hampshire's White Mountains. Bathhouse with hot showers nearby; pets welcome.",
 };
 
 export default function Cabins() {
@@ -24,7 +24,7 @@ export default function Cabins() {
                 <Section variant="dark" className="py-20 md:py-24">
                     <div className="text-center">
                         <p className="text-ochre text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Accommodations</p>
-                        <h1 className="text-cream">Cabins &amp; Yurts</h1>
+                        <h1 className="text-cream">Rustic Cabins &amp; Yurts in the White Mountains</h1>
                         <p className="text-cream/80 text-xl mt-3 font-display italic">Rustic comfort in the wilderness</p>
                     </div>
                 </Section>

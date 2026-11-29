@@ -79,9 +79,9 @@ export default function Header() {
                         <p className="text-cream text-xs md:text-sm uppercase tracking-[0.34em] mb-5 font-medium text-shadow">
                             White Mountains &middot; New Hampshire
                         </p>
-                        <h1 className="text-cream font-display text-5xl md:text-7xl leading-[1.05] mb-4 text-shadow-lg">
+                        <p className="text-cream font-display text-5xl md:text-7xl leading-[1.05] mb-4 text-shadow-lg">
                             Crawford Notch
-                        </h1>
+                        </p>
                         <p className="text-cream/95 text-xl md:text-2xl font-display italic text-shadow">
                             General Store &amp; Campground
                         </p>

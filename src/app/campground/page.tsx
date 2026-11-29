@@ -31,8 +31,8 @@ const features: { icon: IconName; title: string; desc: string }[] = [
 
 export const metadata: Metadata = {
     alternates: { canonical: '/campground/' },
-    title: "Campground",
-    description: "Secluded wooded and riverside campsites at Crawford Notch Campground in the White Mountains of New Hampshire. Tent and RV camping along the Saco River.",
+    title: "Tent & RV Camping in Crawford Notch, NH",
+    description: "100 wooded and riverside tent and RV sites (water and electric hookups) on the Saco River in Crawford Notch, NH. Hot showers, general store, 20 minutes to Bretton Woods.",
 };
 
 export default function Campground() {
@@ -45,7 +45,7 @@ export default function Campground() {
                 <Section variant="brand" className="py-20 md:py-24">
                     <div className="text-center">
                         <p className="text-ochre text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Discover</p>
-                        <h1 className="text-cream">Our Campground</h1>
+                        <h1 className="text-cream">Tent &amp; RV Camping in Crawford Notch</h1>
                         <div className="h-px w-12 bg-ochre mx-auto mt-6" />
                     </div>
                 </Section>

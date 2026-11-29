@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import HomeContent from '@/components/HomeContent';
 import { BOOKING_URL } from '@/lib/booking';
 import { BUSINESS, SITE_URL } from '@/lib/site';
+import { faqs } from '@/lib/content';
 
 export const metadata: Metadata = {
   title: { absolute: 'Crawford Notch Campground | Camping, Cabins & Yurts in the White Mountains, NH' },
@@ -64,11 +65,36 @@ const jsonLd = {
         'Pet friendly',
       ].map(amenity),
       sameAs: BUSINESS.sameAs,
+      foundingDate: '1962',
+      containedInPlace: { '@type': 'Place', name: 'Crawford Notch, White Mountains, New Hampshire' },
       potentialAction: {
         '@type': 'ReserveAction',
         target: { '@type': 'EntryPoint', urlTemplate: BOOKING_URL, actionPlatform: ['http://schema.org/DesktopWebPlatform', 'http://schema.org/MobileWebPlatform'] },
         result: { '@type': 'LodgingReservation', name: 'Campsite, cabin or yurt reservation' },
       },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${SITE_URL}/#faq`,
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    },
+    {
+      '@type': 'Store',
+      '@id': `${SITE_URL}/#store`,
+      name: 'Crawford Notch General Store',
+      url: `${SITE_URL}/`,
+      telephone: BUSINESS.telephone,
+      description: 'General store at Crawford Notch Campground with camping supplies, snacks, essentials and firewood.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: BUSINESS.streetAddress,
+        addressLocality: BUSINESS.addressLocality,
+        addressRegion: BUSINESS.addressRegion,
+        postalCode: BUSINESS.postalCode,
+        addressCountry: 'US',
+      },
+      geo: { '@type': 'GeoCoordinates', latitude: BUSINESS.latitude, longitude: BUSINESS.longitude },
+      containedInPlace: { '@id': `${SITE_URL}/#campground` },
     },
     {
       '@type': 'WebSite',

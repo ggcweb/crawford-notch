@@ -9,12 +9,12 @@ const routes = [
     { from: "From Boston, MA", time: "2.5 hours", steps: ["Take I-93 North to Exit 35 (Route 3)", "Follow Route 3 North through Franconia Notch", "Turn right onto Route 302 East", "Continue on Route 302 through Twin Mountain", "Campground is on the right in Crawford Notch"] },
     { from: "From Portland, ME", time: "2 hours", steps: ["Take Route 302 West from Portland", "Continue through North Conway", "Continue on Route 302 West through Bartlett", "Campground is on the left in Crawford Notch"] },
     { from: "From Montreal, QC", time: "3.5 hours", steps: ["Take I-89 South to I-93 South", "Take Exit 35 for Route 3", "Follow Route 3 North through Franconia Notch", "Turn right onto Route 302 East", "Campground is on the right in Crawford Notch"] },
-    { from: "From North Conway, NH", time: "15 min", steps: ["Take Route 302 West", "Pass through Bartlett", "Continue into Crawford Notch", "Campground is on the left"] },
+    { from: "From North Conway, NH", time: "35 min", steps: ["Take Route 302 West", "Pass through Bartlett", "Continue into Crawford Notch", "Campground is on the left"] },
 ];
 
 export const metadata: Metadata = {
     alternates: { canonical: '/directions/' },
-    title: "Directions",
+    title: "Directions to Crawford Notch Campground, Route 302 NH",
     description: "Directions to Crawford Notch General Store & Campground at 1138 US Route 302, Hart's Location, NH, in the heart of the White Mountains.",
 };
 
@@ -25,7 +25,7 @@ export default function Directions() {
             <main className="flex-1">
                 <Section variant="brand" className="py-20 md:py-24 text-center">
                     <p className="text-ochre text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Getting Here</p>
-                    <h1 className="text-cream">Directions</h1>
+                    <h1 className="text-cream">Directions to Crawford Notch Campground</h1>
                     <p className="text-cream/85 text-lg mt-3">Find your way to Crawford Notch</p>
                 </Section>
 

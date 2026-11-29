@@ -7,6 +7,7 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Icon, type IconName } from '@/components/ui/Icon';
 import { BOOKING_URL } from '@/lib/booking';
+import { distances, faqs } from '@/lib/content';
 
 const highlights: { icon: IconName; label: string }[] = [
   { icon: "pine", label: "100 Acres" },
@@ -43,14 +44,17 @@ export default function HomeContent() {
           <div className="grid md:grid-cols-2 gap-14 lg:gap-20 items-center">
             <div className="space-y-6 animate-fade-in-up">
               <p className="text-rust text-sm uppercase tracking-[0.2em] font-semibold rule-accent">Welcome</p>
-              <h2 className="text-bark-brown-dark">
-                Your mountain getaway awaits
-              </h2>
+              <h1 className="text-bark-brown-dark">
+                Camping, Cabins &amp; Yurts in Crawford Notch, NH
+              </h1>
               <p className="text-lg text-foreground">
                 Crawford Notch Campground is a family-owned and operated campground nestled in the heart of the <strong>White Mountains of New Hampshire</strong>. Scenic Crawford Notch is well known for its awe-inspiring views, majestic mountains, unspoiled wilderness, and miles of hiking trails.
               </p>
               <p className="text-lg text-foreground">
                 Our wooded setting along the banks of the Saco River features secluded campsites and log cabins &mdash; the perfect escape from the hustle and bustle.
+              </p>
+              <p className="text-lg text-foreground">
+                Pitch a tent, bring the RV (water and electric hookups available), or book a rustic cabin or yurt. It&apos;s one of the closest campgrounds to Bretton Woods, the Mount Washington Cog Railway and Attitash, and about 35 minutes from North Conway.
               </p>
               <div className="flex flex-wrap gap-4 pt-2">
                 <Button href={BOOKING_URL} target="_blank" rel="noopener noreferrer" variant="accent" size="lg">Book Your Stay</Button>
@@ -138,6 +142,40 @@ export default function HomeContent() {
           </div>
           <div className="mt-12 text-center">
             <Button href="/activities" variant="primary" size="lg">View all activities</Button>
+          </div>
+        </Section>
+
+        {/* Location + FAQ */}
+        <Section variant="default">
+          <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12">
+            <div>
+              <p className="text-rust text-sm uppercase tracking-[0.2em] mb-4 font-semibold rule-accent">Location</p>
+              <h2 className="text-bark-brown-dark mb-6">Camping near Mount Washington, Bretton Woods &amp; North Conway</h2>
+              <ul className="space-y-2 text-foreground">
+                {distances.map(([place, d]) => (
+                  <li key={place} className="flex justify-between gap-4 border-b border-bark-brown/10 pb-2">
+                    <span className="font-medium">{place}</span>
+                    <span className="text-muted">{d}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-sm text-muted mt-3">Approximate driving distances from the campground on Route 302.</p>
+              <div className="mt-6">
+                <Button href="/directions" variant="outline">Directions</Button>
+              </div>
+            </div>
+            <div>
+              <p className="text-rust text-sm uppercase tracking-[0.2em] mb-4 font-semibold rule-accent">Good to know</p>
+              <h2 className="text-bark-brown-dark mb-6">Campground FAQ</h2>
+              <div className="space-y-5">
+                {faqs.map((f) => (
+                  <div key={f.q}>
+                    <h3 className="text-lg text-bark-brown-dark mb-1">{f.q}</h3>
+                    <p className="text-foreground">{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </Section>
 
