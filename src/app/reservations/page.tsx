@@ -9,7 +9,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/reservations/' },
-    title: "Reservations",
+    title: "Book a Campsite, Cabin or Yurt in Crawford Notch, NH",
     description: "Book your stay at Crawford Notch Campground in New Hampshire's White Mountains. Reserve campsites, cabins, and yurts online through Campspot or by phone.",
 };
 

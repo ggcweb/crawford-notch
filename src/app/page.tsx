@@ -5,10 +5,33 @@ import { BUSINESS, SITE_URL } from '@/lib/site';
 import { faqs } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Crawford Notch Campground | Camping, Cabins & Yurts in the White Mountains, NH' },
+  title: { absolute: 'Crawford Notch Campground | Camping near Crawford Notch State Park, NH' },
   description:
-    "Family-owned campground on the Saco River in Crawford Notch, NH. Wooded tent and RV sites, log cabins and yurts, a general store, and miles of White Mountains hiking nearby.",
+    "Family-owned campground in Crawford Notch, NH, under 2 miles from Crawford Notch State Park. Tent & RV sites, log cabins, yurts, hot showers and a general store.",
   alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://crawfordnotchcamping.com/',
+    siteName: 'Crawford Notch Campground',
+    title: 'Crawford Notch Campground | Camping near Crawford Notch State Park, NH',
+    description:
+      "Family-owned campground in Crawford Notch, NH, under 2 miles from Crawford Notch State Park. Tent & RV sites, log cabins, yurts, hot showers and a general store.",
+    images: [
+      {
+        url: '/image.jpg',
+        width: 1830,
+        height: 1396,
+        alt: 'Autumn foliage along the Saco River at Crawford Notch, New Hampshire',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Crawford Notch Campground | Camping near Crawford Notch State Park, NH',
+    description: 'Tent and RV sites, cabins and yurts on the Saco River, under 2 miles from Crawford Notch State Park, NH.',
+    images: ['/image.jpg'],
+  },
 };
 
 const amenity = (name: string) => ({ '@type': 'LocationFeatureSpecification', name, value: true });

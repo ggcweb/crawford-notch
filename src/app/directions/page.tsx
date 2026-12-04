@@ -14,7 +14,7 @@ const routes = [
 
 export const metadata: Metadata = {
     alternates: { canonical: '/directions/' },
-    title: "Directions to Crawford Notch Campground, Route 302 NH",
+    title: "Directions: 1138 US Route 302, Hart's Location, NH",
     description: "Directions to Crawford Notch General Store & Campground at 1138 US Route 302, Hart's Location, NH, in the heart of the White Mountains.",
 };
 

@@ -17,7 +17,7 @@ const prohibited = ["Firearms and weapons", "Fireworks", "Loud music or generato
 
 export const metadata: Metadata = {
     alternates: { canonical: '/rules/' },
-    title: "Campground Rules",
+    title: "Campground Rules, Quiet Hours & Guest Guidelines",
     description: "Campground rules and guidelines for a safe, enjoyable stay at Crawford Notch Campground in the White Mountains of New Hampshire.",
 };
 
