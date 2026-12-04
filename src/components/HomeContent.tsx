@@ -45,10 +45,13 @@ export default function HomeContent() {
             <div className="space-y-6 animate-fade-in-up">
               <p className="text-rust text-sm uppercase tracking-[0.2em] font-semibold rule-accent">Welcome</p>
               <h1 className="text-bark-brown-dark">
-                Camping, Cabins &amp; Yurts in Crawford Notch, NH
+                Crawford Notch Campground near Crawford Notch State Park, NH
               </h1>
               <p className="text-lg text-foreground">
                 Crawford Notch Campground is a family-owned and operated campground nestled in the heart of the <strong>White Mountains of New Hampshire</strong>. Scenic Crawford Notch is well known for its awe-inspiring views, majestic mountains, unspoiled wilderness, and miles of hiking trails.
+              </p>
+              <p className="text-lg text-foreground">
+                We&apos;re on Route 302 just south of <strong>Crawford Notch State Park</strong>: the Arethusa Falls trailhead and the park&apos;s Dry River Campground are under 2 miles up the road, and the Willey House historic site is about 4.5 miles away.
               </p>
               <p className="text-lg text-foreground">
                 Our wooded setting along the banks of the Saco River features secluded campsites and log cabins &mdash; the perfect escape from the hustle and bustle.

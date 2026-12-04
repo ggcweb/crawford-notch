@@ -22,7 +22,7 @@ const facilities: { icon: IconName; title: string }[] = [
 
 export const metadata: Metadata = {
     alternates: { canonical: '/campground-map/' },
-    title: "Campground Map",
+    title: "Interactive Campsite Map: Tent, RV, Cabin & Yurt Sites",
     description: "Explore our interactive map of tent, RV, cabin, and yurt sites at Crawford Notch Campground in the White Mountains of New Hampshire.",
 };
 
