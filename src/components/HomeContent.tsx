@@ -45,7 +45,7 @@ export default function HomeContent() {
             <div className="space-y-6 animate-fade-in-up">
               <p className="text-rust text-sm uppercase tracking-[0.2em] font-semibold rule-accent">Welcome</p>
               <h1 className="text-bark-brown-dark">
-                Crawford Notch Campground near Crawford Notch State Park, NH
+                Crawford Notch Campground: Camping in the White Mountains, NH
               </h1>
               <p className="text-lg text-foreground">
                 Crawford Notch Campground is a family-owned and operated campground nestled in the heart of the <strong>White Mountains of New Hampshire</strong>. Scenic Crawford Notch is well known for its awe-inspiring views, majestic mountains, unspoiled wilderness, and miles of hiking trails.
