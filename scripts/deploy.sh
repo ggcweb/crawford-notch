@@ -18,5 +18,5 @@ $SSH "$USER_@$HOST" "mkdir -p ~/tmp && tar czf ~/tmp/public_html-\$(date +%Y%m%d
 
 rsync -az --delete --exclude='.well-known' -e "$SSH" out/ "$USER_@$HOST:$DOCROOT"
 
-echo "Uploaded. Flush the Dynamic Cache: Site Tools > Speed > Caching > Dynamic Cache > Flush Cache"
+$SSH "$USER_@$HOST" "site-tools-client domain-all update id=1 flush_cache=1" >/dev/null && echo "Uploaded and cache flushed."
 echo "Then: npm run indexnow"
