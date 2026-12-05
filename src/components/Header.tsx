@@ -16,6 +16,7 @@ const navLinks: { href: string; label: string; external?: boolean }[] = [
     { href: '/policies', label: 'Policies' },
     { href: '/rules', label: 'Rules' },
     { href: '/activities', label: 'Activities' },
+    { href: '/general-store', label: 'Store' },
     { href: '/directions', label: 'Directions' },
 ];
 

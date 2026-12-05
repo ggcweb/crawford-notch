@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
 import { Icon } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 const generalRules = [
     "Quiet hours are from 10:00 PM to 8:00 AM. Please be respectful of your neighbors.",
@@ -21,9 +23,12 @@ export const metadata: Metadata = {
     description: "Campground rules and guidelines for a safe, enjoyable stay at Crawford Notch Campground in the White Mountains of New Hampshire.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Rules', path: '/rules/' }]));
+
 export default function Rules() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
             <main className="flex-1">
                 <Section variant="dark" className="py-20 md:py-24 text-center">

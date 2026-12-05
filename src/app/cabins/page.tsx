@@ -4,6 +4,9 @@ import Footer from '@/components/Footer';
 import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
 import { Icon } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { SITE_URL } from '@/lib/site';
+import { breadcrumb, campgroundWithOffers, graph } from '@/lib/schema';
 
 const essentials = ["Sleeping bags or bedding", "Pillows", "Towels", "Flashlight or lantern", "Cooking equipment", "Food and beverages", "Cooler with ice"];
 const recommended = ["Camp chairs", "Bug spray", "Sunscreen", "Hiking boots", "Swimwear", "Camera", "Books and games"];
@@ -14,9 +17,12 @@ export const metadata: Metadata = {
     description: "Rustic log cabins and yurts for rent at Crawford Notch Campground on the Saco River in New Hampshire's White Mountains. Bathhouse with hot showers nearby; pets welcome.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Cabins & Yurts', path: '/cabins/' }]), campgroundWithOffers(`${SITE_URL}/cabins/`, ['Rustic log cabin', 'Yurt']));
+
 export default function Cabins() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
 
             <main className="flex-1">

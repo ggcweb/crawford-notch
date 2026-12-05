@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
 import { Icon } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 const routes = [
     { from: "From Boston, MA", time: "2.5 hours", steps: ["Take I-93 North to Exit 35 (Route 3)", "Follow Route 3 North through Franconia Notch", "Turn right onto Route 302 East", "Continue on Route 302 through Twin Mountain", "Campground is on the right in Crawford Notch"] },
@@ -18,9 +20,12 @@ export const metadata: Metadata = {
     description: "Directions to Crawford Notch General Store & Campground at 1138 US Route 302, Hart's Location, NH, in the heart of the White Mountains.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Directions', path: '/directions/' }]));
+
 export default function Directions() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
             <main className="flex-1">
                 <Section variant="brand" className="py-20 md:py-24 text-center">

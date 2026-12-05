@@ -51,13 +51,13 @@ export default function HomeContent() {
                 Crawford Notch Campground is a family-owned and operated campground nestled in the heart of the <strong>White Mountains of New Hampshire</strong>. Scenic Crawford Notch is well known for its awe-inspiring views, majestic mountains, unspoiled wilderness, and miles of hiking trails.
               </p>
               <p className="text-lg text-foreground">
-                We&apos;re on Route 302 just south of <strong>Crawford Notch State Park</strong>: the Arethusa Falls trailhead and the park&apos;s Dry River Campground are under 2 miles up the road, and the Willey House historic site is about 4.5 miles away.
+                We&apos;re on Route 302 just south of <strong>Crawford Notch State Park</strong>: the Arethusa Falls trailhead and the park&apos;s Dry River Campground are under 2 miles up the road, and the Willey House historic site is about 4.5 miles away. Our <Link href="/crawford-notch-state-park-camping/" className="text-forest-green underline hover:no-underline">Crawford Notch State Park camping guide</Link> covers the trails, the state campground and how to plan your stay.
               </p>
               <p className="text-lg text-foreground">
                 Our wooded setting along the banks of the Saco River features secluded campsites and log cabins &mdash; the perfect escape from the hustle and bustle.
               </p>
               <p className="text-lg text-foreground">
-                Pitch a tent, bring the RV (water and electric hookups available), or book a rustic cabin or yurt. It&apos;s one of the closest campgrounds to Bretton Woods, the Mount Washington Cog Railway and Attitash, and about 35 minutes from North Conway.
+                Pitch a tent, bring the RV (water and electric hookups available), or book a rustic cabin or yurt. It&apos;s one of the closest campgrounds to Bretton Woods, the Mount Washington Cog Railway and Attitash, and about 35 minutes from North Conway. Forgot something? The <Link href="/general-store/" className="text-forest-green underline hover:no-underline">general store</Link> on site has camping supplies, snacks, essentials and local firewood.
               </p>
               <div className="flex flex-wrap gap-4 pt-2">
                 <Button href={BOOKING_URL} target="_blank" rel="noopener noreferrer" variant="accent" size="lg">Book Your Stay</Button>

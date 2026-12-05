@@ -10,6 +10,8 @@ const pages: { path: string; changeFrequency: MetadataRoute.Sitemap[number]['cha
     { path: '/cabins/', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/reservations/', changeFrequency: 'monthly', priority: 0.9 },
     { path: '/rates/', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/crawford-notch-state-park-camping/', changeFrequency: 'monthly', priority: 0.8 },
+    { path: '/general-store/', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/activities/', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/campground-map/', changeFrequency: 'yearly', priority: 0.6 },
     { path: '/directions/', changeFrequency: 'yearly', priority: 0.6 },

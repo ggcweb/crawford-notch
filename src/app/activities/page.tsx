@@ -1,9 +1,12 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
 import { Icon, type IconName } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 const onSite: { icon: IconName; title: string; desc: string }[] = [
     { icon: "water", title: "River Swimming", desc: "Cool off in the crystal-clear waters of the Saco River, right at our doorstep." },
@@ -36,9 +39,12 @@ export const metadata: Metadata = {
     description: "Things to do near Crawford Notch, NH: Arethusa Falls and Mount Willard hikes, Saco River swimming and fishing, the Cog Railway, Bretton Woods, Story Land and North Conway.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Things to Do', path: '/activities/' }]));
+
 export default function Activities() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
             <main className="flex-1">
                 <Section variant="brand" className="py-20 md:py-24 text-center">
@@ -88,6 +94,11 @@ export default function Activities() {
                                 </Card>
                             ))}
                         </div>
+                        <p className="text-cream/85 text-center mt-10">
+                            Planning around the state park? Read our{' '}
+                            <Link href="/crawford-notch-state-park-camping/" className="text-ochre underline hover:no-underline">Crawford Notch State Park camping guide</Link>{' '}
+                            for Arethusa Falls, Frankenstein Cliff, Ripley Falls and the Willey House site.
+                        </p>
                     </div>
                 </Section>
 
