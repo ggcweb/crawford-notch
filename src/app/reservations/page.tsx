@@ -6,6 +6,8 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { BOOKING_URL } from '@/lib/booking';
 import Link from 'next/link';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/reservations/' },
@@ -13,9 +15,12 @@ export const metadata: Metadata = {
     description: "Book your stay at Crawford Notch Campground in New Hampshire's White Mountains. Reserve campsites, cabins, and yurts online through Campspot or by phone.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Reservations', path: '/reservations/' }]));
+
 export default function Reservations() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
             <main className="flex-1">
                 <Section variant="brand" className="py-20 md:py-24 text-center">

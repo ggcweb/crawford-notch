@@ -5,6 +5,8 @@ import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Icon, type IconName } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 const siteTypes: { icon: IconName; title: string; features: string[] }[] = [
     { icon: "tent", title: "Tent Sites", features: ["Secluded, wooded locations", "Fire ring and picnic table", "Access to bathhouse facilities", "Close to river access"] },
@@ -35,9 +37,12 @@ export const metadata: Metadata = {
     description: "100 wooded and riverside tent and RV sites (water and electric hookups) on the Saco River in Crawford Notch, NH. Hot showers, general store, 20 minutes to Bretton Woods.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Tent & RV Camping', path: '/campground/' }]));
+
 export default function Campground() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
 
             <main className="flex-1">

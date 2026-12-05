@@ -105,7 +105,7 @@ const jsonLd = {
       '@type': 'Store',
       '@id': `${SITE_URL}/#store`,
       name: 'Crawford Notch General Store',
-      url: `${SITE_URL}/`,
+      url: `${SITE_URL}/general-store/`,
       telephone: BUSINESS.telephone,
       description: 'General store at Crawford Notch Campground with camping supplies, snacks, essentials and firewood.',
       address: {

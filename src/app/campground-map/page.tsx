@@ -3,6 +3,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CampgroundMapViewer from '@/components/CampgroundMapViewer';
 import { Icon, type IconName } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 const legend: { icon: IconName; title: string; desc: string }[] = [
     { icon: "tent", title: "Tent Sites", desc: "Primitive & Electric" },
@@ -26,9 +28,12 @@ export const metadata: Metadata = {
     description: "Explore our interactive map of tent, RV, cabin, and yurt sites at Crawford Notch Campground in the White Mountains of New Hampshire.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Campground Map', path: '/campground-map/' }]));
+
 export default function CampgroundMap() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
 
             <main className="flex-1">

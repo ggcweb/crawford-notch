@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
 import { Icon } from '@/components/ui/Icon';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumb, graph } from '@/lib/schema';
 
 export const metadata: Metadata = {
     alternates: { canonical: '/policies/' },
@@ -11,9 +13,12 @@ export const metadata: Metadata = {
     description: "Reservation, payment, cancellation, and campground policies for Crawford Notch Campground in New Hampshire. Plan your White Mountains stay with confidence.",
 };
 
+const jsonLd = graph(breadcrumb([{ name: 'Policies', path: '/policies/' }]));
+
 export default function Policies() {
     return (
         <div className="min-h-screen flex flex-col">
+            <JsonLd data={jsonLd} />
             <Header />
             <main className="flex-1">
                 <Section variant="burgundy" className="py-20 md:py-24">

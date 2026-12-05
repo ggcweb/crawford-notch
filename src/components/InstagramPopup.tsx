@@ -8,8 +8,10 @@ export default function InstagramPopup() {
     const dialogRef = useRef<HTMLDivElement>(null);
 
     // Shown on every page load; dismissing only hides it until the next load.
+    // Opened on the first frame after hydration so it stays out of the static HTML.
     useEffect(() => {
-        setOpen(true);
+        const id = requestAnimationFrame(() => setOpen(true));
+        return () => cancelAnimationFrame(id);
     }, []);
 
     const dismiss = useCallback(() => setOpen(false), []);
