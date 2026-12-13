@@ -86,6 +86,14 @@ export function campgroundWithOffers(pageUrl: string, names?: string[]) {
         checkinTime: '13:00',
         checkoutTime: '11:00',
         petsAllowed: true,
+        // Real Google rating (same number shown on the homepage), checked 2026-12-13.
+        aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: '4.4',
+            reviewCount: '801',
+            bestRating: '5',
+            worstRating: '1',
+        },
         makesOffer: list.map(offer),
         potentialAction: {
             '@type': 'ReserveAction',

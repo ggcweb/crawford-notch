@@ -73,6 +73,14 @@ const jsonLd = {
       petsAllowed: true,
       priceRange: '$$',
       currenciesAccepted: 'USD',
+      // Real Google rating (same number shown on the homepage), checked 2026-12-13.
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: '4.4',
+        reviewCount: '801',
+        bestRating: '5',
+        worstRating: '1',
+      },
       amenityFeature: [
         'Tent sites',
         'RV sites with water and electric hookups',
