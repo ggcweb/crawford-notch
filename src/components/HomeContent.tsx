@@ -52,7 +52,7 @@ export default function HomeContent() {
                 <span>4.4 on Google (801 reviews)</span>
               </p>
               <p className="text-lg text-foreground">
-                Crawford Notch Campground is a family-owned and operated campground nestled in the heart of the <strong>White Mountains of New Hampshire</strong>. Scenic Crawford Notch is well known for its awe-inspiring views, majestic mountains, unspoiled wilderness, and miles of hiking trails.
+                Crawford Notch Campground is a family-owned and operated campground nestled in the heart of the <strong>White Mountains of New Hampshire</strong>. Scenic Crawford Notch is well known for its awe-inspiring views, majestic mountains, unspoiled wilderness, and miles of hiking trails; our <Link href="/crawford-notch/" className="text-forest-green underline hover:no-underline">Crawford Notch guide</Link> covers the drive, the waterfalls and the best hikes.
               </p>
               <p className="text-lg text-foreground">
                 We&apos;re on Route 302 just south of <strong>Crawford Notch State Park</strong>: the Arethusa Falls trailhead and the park&apos;s Dry River Campground are under 2 miles up the road, and the Willey House historic site is about 4.5 miles away. Our <Link href="/crawford-notch-state-park-camping/" className="text-forest-green underline hover:no-underline">Crawford Notch State Park camping guide</Link> covers the trails, the state campground and how to plan your stay.
