@@ -205,9 +205,11 @@ export default function StateParkCamping() {
                         <p>
                             Staying at the south end of the park puts the waterfalls and the Willey House to the north, and Attitash,
                             Story Land and North Conway to the south. Bretton Woods and the Mount Washington Cog Railway are about 20
-                            minutes away, and North Conway village about 35. See our{' '}
-                            <Link href="/activities/" className="text-forest-green underline hover:no-underline">things to do</Link>{' '}
-                            page for more.
+                            minutes away, and North Conway village about 35. Our{' '}
+                            <Link href="/crawford-notch/" className="text-forest-green underline hover:no-underline">Crawford Notch visitor guide</Link>{' '}
+                            walks the whole Route 302 drive stop by stop, and the{' '}
+                            <Link href="/activities/" className="text-forest-green underline hover:no-underline">activities</Link>{' '}
+                            page covers day trips beyond the notch.
                         </p>
                         <p>
                             On rainy days, the Saco River and the{' '}

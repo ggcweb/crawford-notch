@@ -9,6 +9,7 @@ const exploreLinks: FooterLink[] = [
     { href: '/cabins', label: 'Cabins & Yurts' },
     { href: '/rates', label: 'Rates & Reservations' },
     { href: '/activities', label: 'Activities' },
+    { href: '/crawford-notch', label: 'Crawford Notch Guide' },
     { href: '/campground-map', label: 'Campground Map' },
     { href: '/general-store', label: 'General Store' },
     { href: '/crawford-notch-state-park-camping', label: 'State Park Camping Guide' },

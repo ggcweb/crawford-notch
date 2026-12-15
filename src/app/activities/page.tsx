@@ -19,7 +19,7 @@ const onSite: { icon: IconName; title: string; desc: string }[] = [
 
 const trails = [
     { name: "Mount Willard Trail", difficulty: "Moderate · 3.2 miles", desc: "One of the most rewarding hikes for the effort. Stunning views from the summit overlooking Crawford Notch." },
-    { name: "Arethusa Falls Trail", difficulty: "Moderate · 2.6 miles", desc: "Hike to New Hampshire's highest waterfall, a spectacular 200-foot cascade." },
+    { name: "Arethusa Falls Trail", difficulty: "Moderate · about 3 miles round trip", desc: "Hike to New Hampshire's tallest single-drop waterfall, about 140 feet high. The trailhead is under 2 miles from camp." },
     { name: "Mount Crawford Trail", difficulty: "Moderate–Strenuous · 5 miles", desc: "360-degree views from the summit make this challenging hike worthwhile." },
     { name: "Zealand Falls Trail", difficulty: "Easy–Moderate · 5.6 miles", desc: "Beautiful waterfall hike with an AMC hut at the destination. Great family hike." },
 ];
@@ -35,11 +35,11 @@ const attractions: { icon: IconName; title: string; desc: string }[] = [
 
 export const metadata: Metadata = {
     alternates: { canonical: '/activities/' },
-    title: "Things to Do & Hiking Near Crawford Notch, NH",
-    description: "Things to do near Crawford Notch, NH: Arethusa Falls and Mount Willard hikes, Saco River swimming and fishing, the Cog Railway, Bretton Woods, Story Land and North Conway.",
+    title: "Campground Activities & Nearby Attractions",
+    description: "Activities at Crawford Notch Campground, NH: Saco River swimming, tubing and fishing on site, nearby hikes, and day trips to the Cog Railway, Bretton Woods, Story Land and North Conway.",
 };
 
-const jsonLd = graph(breadcrumb([{ name: 'Things to Do', path: '/activities/' }]));
+const jsonLd = graph(breadcrumb([{ name: 'Activities', path: '/activities/' }]));
 
 export default function Activities() {
     return (
@@ -48,9 +48,13 @@ export default function Activities() {
             <Header />
             <main className="flex-1">
                 <Section variant="brand" className="py-20 md:py-24 text-center">
-                    <p className="text-ochre text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Things To Do</p>
-                    <h1 className="text-cream">Things to Do in Crawford Notch</h1>
-                    <p className="text-cream/85 text-lg mt-3">Endless adventures in the White Mountains</p>
+                    <p className="text-ochre text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Activities</p>
+                    <h1 className="text-cream">Activities at Crawford Notch Campground</h1>
+                    <p className="text-cream/85 text-lg mt-3">On the river at camp, and day trips across the White Mountains</p>
+                    <p className="text-cream/85 mt-5">
+                        Exploring the notch itself? Start with our{' '}
+                        <Link href="/crawford-notch/" className="text-ochre underline hover:no-underline">Crawford Notch visitor guide</Link>.
+                    </p>
                 </Section>
 
                 <Section variant="default">
