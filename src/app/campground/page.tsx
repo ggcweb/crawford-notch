@@ -7,6 +7,12 @@ import { Button } from '@/components/ui/Button';
 import { Icon, type IconName } from '@/components/ui/Icon';
 import JsonLd from '@/components/JsonLd';
 import { breadcrumb, graph } from '@/lib/schema';
+import { faqs } from '@/lib/content';
+
+// The site-wide FAQ list, filtered to the ones about the sites and amenities on this page.
+const pageFaqs = faqs.filter((f) =>
+    f.q.includes('showers') || f.q.includes('hookups') || f.q.includes('running water')
+);
 
 const siteTypes: { icon: IconName; title: string; features: string[] }[] = [
     { icon: "tent", title: "Tent Sites", features: ["Secluded, wooded locations", "Fire ring and picnic table", "Access to bathhouse facilities", "Close to river access"] },
@@ -16,7 +22,7 @@ const siteTypes: { icon: IconName; title: string; features: string[] }[] = [
 ];
 
 const amenities: { icon: IconName; title: string; desc: string }[] = [
-    { icon: "shower", title: "Modern Bathhouse", desc: "Clean restrooms with hot showers" },
+    { icon: "shower", title: "Hot Showers", desc: "Modern bathhouse with clean restrooms and hot showers" },
     { icon: "store", title: "General Store", desc: "Camping supplies, snacks, and essentials" },
     { icon: "firewood", title: "Firewood", desc: "Available for purchase at the store" },
     { icon: "tap", title: "Potable Water", desc: "Fresh water spigots throughout" },
@@ -37,7 +43,13 @@ export const metadata: Metadata = {
     description: "100 wooded and riverside tent and RV sites (water and electric hookups) on the Saco River in Crawford Notch, NH. Hot showers, general store, 20 minutes to Bretton Woods.",
 };
 
-const jsonLd = graph(breadcrumb([{ name: 'Tent & RV Camping', path: '/campground/' }]));
+const jsonLd = graph(
+    breadcrumb([{ name: 'Tent & RV Camping', path: '/campground/' }]),
+    {
+        '@type': 'FAQPage',
+        mainEntity: pageFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }
+);
 
 export default function Campground() {
     return (
@@ -112,6 +124,24 @@ export default function Campground() {
                                 <p className="text-cream/85 text-[0.95rem]">{item.desc}</p>
                             </div>
                         ))}
+                    </div>
+                </Section>
+
+                {/* FAQ */}
+                <Section variant="default">
+                    <div className="max-w-3xl mx-auto">
+                        <div className="text-center mb-10">
+                            <p className="text-rust text-sm uppercase tracking-[0.2em] mb-4 font-semibold">Good to know</p>
+                            <h2 className="text-bark-brown-dark">Campsite &amp; amenity FAQ</h2>
+                        </div>
+                        <div className="space-y-6">
+                            {pageFaqs.map((f) => (
+                                <div key={f.q}>
+                                    <h3 className="text-lg text-bark-brown-dark mb-1">{f.q}</h3>
+                                    <p className="text-foreground">{f.a}</p>
+                                </div>
+                            ))}
+                        </div>
                     </div>
                 </Section>
 

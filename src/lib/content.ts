@@ -12,8 +12,8 @@ export const distances: [string, string][] = [
 
 export const faqs: { q: string; a: string }[] = [
   {
-    q: "Does Crawford Notch Campground have showers?",
-    a: "Yes. Our bathhouse has clean restrooms with hot showers, a short walk from the campsites, cabins and yurts.",
+    q: "Is there camping with showers near Crawford Notch?",
+    a: "Yes. Crawford Notch Campground has a bathhouse with clean restrooms and hot showers, a short walk from the campsites, cabins and yurts — no need to go without a shower on a multi-day trip.",
   },
   {
     q: "Do you have RV sites with hookups?",
